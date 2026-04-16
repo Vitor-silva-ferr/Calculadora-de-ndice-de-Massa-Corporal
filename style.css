@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    outline: 0;
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    --corroxa: #2E1065;
+    --corverde: #10B981;
+    --corbranca: #FFFFFF;
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--corroxa);
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    margin: 70px 10px;
+    font-size: 25px;
+    color: var(--corbranca);
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+header span {
+    color: var(--corverde);
+}
+
+#wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+#wrapper form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 50%;
+    max-width: 700px;
+    border: 5px solid var(--corverde);
+    border-radius: 5px;
+    padding: 30px;
+}
+
+form label {
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--corbranca);
+    margin: 15px 0px;
+}
+
+form i {
+    color: var(--corverde);
+    margin-right: 10px;
+}
+
+form input {
+    padding: 10px;
+    font-size: 17px;
+    background: transparent;
+    border: 5px solid var(--corverde);
+    border-radius: 5px;
+    color: var(--corbranca);
+    font-weight: bold;
+    margin: 10px 2px;
+    width: 50%;
+}
+
+form input[type="submit"] {
+    background-color: var(--corverde);
+    text-transform: uppercase;
+    cursor: pointer;
+    width: 50%;
+    transition: 0.3s;
+}
+
+form input[type="submit"]:hover {
+    transform: scale(1.05)
+}
+
+#resu {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 180vh;
+    background-color: #000000b7;
+    display: none;
+}
+
+#containerResultado {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 200px;
+    margin-left: 25%;
+    width: 50%;
+    background-color: #210555;
+    padding: 20px;
+    border-radius: 5px;
+    border: 5px solid var(--corverde);
+}
+
+#containerResultado h1 {
+    color: var(--corbranca);
+
+}
+
+#containerResultado span {
+    color: var(--corverde);
+}
+
+#closeResultado {
+    background-color: var(--corverde);
+    color: var(--corbranca);
+    font-weight: bold;
+    margin-top: 30px;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 20px;
+    width: 20%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#closeResultado:hover {
+    transform: scale(1.05);
+}
+
+#resultado {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#resultado h1 {
+    font-size: 22px;
+}
+
+#resultado p {
+    color: var(--corbranca);
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+aside {
+    color: var(--corbranca);
+    margin: 50px 0px;   
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#description{ 
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+details {
+    border: 3px solid var(--corverde);
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 17px;
+    padding: 10px;
+    margin: 10px 10px;
+}
+
+
+summary::marker {
+    color: var(--corverde);
+}
+
+
+@media (max-width: 900px) {
+
+    header {
+        font-size: 20px;
+        margin: 40px 10px;
+        text-align: center;
+    }
+
+    #wrapper form {
+        width: 80%;
+        padding: 20px;
+    }
+
+    form input {
+        width: 80%;
+    }
+
+    form input[type="submit"] {
+        width: 80%;
+    }
+
+    #containerResultado {
+        width: 80%;
+        margin-left: 10%;
+        margin-top: 150px;
+    }
+
+    #closeResultado {
+        width: 40%;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    header {
+        font-size: 18px;
+        margin: 30px 10px;
+    }
+
+    #wrapper {
+        margin-top: 20px;
+    }
+
+    #wrapper form {
+        width: 90%;
+        padding: 15px;
+    }
+
+    form label {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    form input {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    form input[type="submit"] {
+        width: 100%;
+    }
+
+    #containerResultado {
+        width: 90%;
+        margin-left: 5%;
+        margin-top: 120px;
+        padding: 15px;
+    }
+
+    #containerResultado h1 {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    #resultado h1 {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    #resultado p {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    #closeResultado {
+        width: 60%;
+        font-size: 16px;
+    }
+}

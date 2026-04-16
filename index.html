@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora - IMC</title>
+</head>
+
+<body>
+
+    <header>
+        <h1 id="title">Olá! Descubra seu <span>IMC🔥</span></h1>
+    </header>
+
+    <article id="wrapper">
+        <form onsubmit="calcular(event)">
+
+            <label for="peso"><i class="fa-solid fa-weight-hanging"></i>Digite seu peso</label>
+            <input type="text" inputmode="numeric" id="peso" placeholder="Ex: 65 " />
+
+            <label for="altura"><i class="fa-solid fa-ruler-vertical"></i>Digite sua altura</label>
+            <input type="text" id="altura" placeholder="Ex 1.65" />
+
+
+            <input type="submit" value="calcular" id="open">
+
+
+
+        </form>
+    </article>
+
+    <div id="resu">
+        <div id="containerResultado">
+            <h1>🔥 Seu <span>resultado! 🔥</span></h1>
+            <div id="resultado">
+            </div>
+
+            <button id="closeResultado">Fechar</button>
+        </div>
+    </div>
+
+
+    <aside>
+        <h1>Legenda</h1>
+
+        <div id="description">
+            <details>
+                <summary>IMC abaixo de 17</summary>
+                <p>Muito abaixo do peso. É importante procurar orientação médica.</p>
+            </details>
+
+            <details>
+                <summary>IMC entre 17 e 18.49</summary>
+                <p>Abaixo do peso. Pode indicar magreza excessiva.</p>
+            </details>
+
+            <details>
+                <summary>IMC entre 18.5 e 24.9</summary>
+                <p>Peso ideal. Faixa considerada saudável.</p>
+            </details>
+
+            <details>
+                <summary>IMC entre 25 e 29.9</summary>
+                <p>Acima do peso. Indica sobrepeso.</p>
+            </details>
+
+            <details>
+                <summary>IMC 30 ou mais</summary>
+                <p>Obesidade. Recomenda-se acompanhamento profissional.</p>
+            </details>
+        </div>
+
+    </aside>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
