@@ -39,7 +39,7 @@ function calcular(event) {
         resultado.innerHTML = "<h1>⚠️Cuidado! Você está acima do peso!⚠️ </h1>" + `<p>Seu imc - ${imc.toFixed(2)}</p>`;
     }
     else if (imc >= 30) {
-        resultado.innerHTML = "<h1>🚨Você está pode está obeso!🚨</h1>" + `<p>Seu imc - ${imc.toFixed(2)}</p>`;
+        resultado.innerHTML = "<h1>🚨Você está obeso!🚨</h1>" + `<p>Seu imc - ${imc.toFixed(2)}</p>`;
     }
 
     resu.style.display = 'block'
